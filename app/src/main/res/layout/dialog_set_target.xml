@@ -12,7 +12,7 @@
         android:text="🎯 Set Target Harian"
         android:textSize="20sp"
         android:textStyle="bold"
-        android:textColor="@color/maroon"
+        android:textColor="@color/sage"
         android:layout_marginBottom="20dp" />
 
     <!-- Target Menit - DALAM KOTAK -->
@@ -28,7 +28,7 @@
             android:layout_height="wrap_content"
             android:text="Target Belajar"
             android:textSize="12sp"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginStart="16dp"
             android:layout_marginTop="8dp" />
 

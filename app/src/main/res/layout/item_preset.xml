@@ -27,7 +27,7 @@
                 android:text="Pomodoro 25/5"
                 android:textSize="16sp"
                 android:textStyle="bold"
-                android:textColor="@color/maroon" />
+                android:textColor="@color/sage" />
 
             <TextView
                 android:id="@+id/tv_preset_duration"

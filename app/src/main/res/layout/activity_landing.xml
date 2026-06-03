@@ -25,24 +25,24 @@
                 android:id="@+id/iv_logo"
                 android:layout_width="120dp"
                 android:layout_height="120dp"
-                android:src="@drawable/clomato"
+                android:src="@drawable/snakeclock"
                 android:layout_marginBottom="16dp" />
 
             <TextView
                 android:id="@+id/tv_title"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Pomodoro Timer"
+                android:text="Lajustudi"
                 android:textSize="36sp"
                 android:textStyle="bold"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:layout_marginBottom="8dp" />
 
             <TextView
                 android:id="@+id/tv_subtitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Pomodoro Timer untuk Belajar Lebih Fokus"
+                android:text="Lajustudi untuk Belajar Lebih Fokus"
                 android:textSize="16sp"
                 android:textColor="@color/text_secondary"
                 android:layout_marginBottom="32dp"

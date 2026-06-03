@@ -12,7 +12,7 @@
         android:text="⏱️ Preset Timer"
         android:textSize="24sp"
         android:textStyle="bold"
-        android:textColor="@color/maroon"
+        android:textColor="@color/sage"
         android:layout_marginBottom="16dp" />
 
     <Button

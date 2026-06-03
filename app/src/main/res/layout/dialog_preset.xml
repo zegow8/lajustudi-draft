@@ -18,7 +18,7 @@
             android:text="Tambah Preset"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="20dp" />
 
         <!-- Nama Preset - DALAM KOTAK -->
@@ -34,7 +34,7 @@
                 android:layout_height="wrap_content"
                 android:text="Nama Preset"
                 android:textSize="12sp"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:layout_marginStart="16dp"
                 android:layout_marginTop="8dp" />
 
@@ -60,7 +60,7 @@
             android:text="⏰ Durasi Belajar"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="8dp" />
 
         <!-- Input Durasi Belajar -->
@@ -83,7 +83,7 @@
                     android:layout_height="wrap_content"
                     android:text="Jam"
                     android:textSize="10sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="12dp"
                     android:layout_marginTop="6dp" />
 
@@ -105,7 +105,7 @@
                 android:layout_height="wrap_content"
                 android:text=":"
                 android:textSize="20sp"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:padding="8dp"
                 android:gravity="center" />
 
@@ -122,7 +122,7 @@
                     android:layout_height="wrap_content"
                     android:text="Menit"
                     android:textSize="10sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="12dp"
                     android:layout_marginTop="6dp" />
 
@@ -144,7 +144,7 @@
                 android:layout_height="wrap_content"
                 android:text=":"
                 android:textSize="20sp"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:padding="8dp"
                 android:gravity="center" />
 
@@ -160,7 +160,7 @@
                     android:layout_height="wrap_content"
                     android:text="Detik"
                     android:textSize="10sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="12dp"
                     android:layout_marginTop="6dp" />
 
@@ -186,7 +186,7 @@
             android:text="☕ Durasi Istirahat"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="8dp" />
 
         <!-- Input Durasi Istirahat -->
@@ -209,7 +209,7 @@
                     android:layout_height="wrap_content"
                     android:text="Jam"
                     android:textSize="10sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="12dp"
                     android:layout_marginTop="6dp" />
 
@@ -231,7 +231,7 @@
                 android:layout_height="wrap_content"
                 android:text=":"
                 android:textSize="20sp"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:padding="8dp"
                 android:gravity="center" />
 
@@ -248,7 +248,7 @@
                     android:layout_height="wrap_content"
                     android:text="Menit"
                     android:textSize="10sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="12dp"
                     android:layout_marginTop="6dp" />
 
@@ -270,7 +270,7 @@
                 android:layout_height="wrap_content"
                 android:text=":"
                 android:textSize="20sp"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:padding="8dp"
                 android:gravity="center" />
 
@@ -286,7 +286,7 @@
                     android:layout_height="wrap_content"
                     android:text="Detik"
                     android:textSize="10sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="12dp"
                     android:layout_marginTop="6dp" />
 
@@ -312,7 +312,7 @@
             android:text="📁 Kategori"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="8dp" />
 
         <Spinner

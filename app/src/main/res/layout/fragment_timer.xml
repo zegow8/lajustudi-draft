@@ -18,7 +18,7 @@
             android:text="⏱️ Set Timer"
             android:textSize="20sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="16dp" />
 
         <!-- Countdown Display dengan background card -->
@@ -45,7 +45,7 @@
                     android:text="25:00"
                     android:textSize="56sp"
                     android:textStyle="bold"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:gravity="center"
                     android:fontFamily="monospace" />
 
@@ -60,7 +60,7 @@
             android:text="📚 Durasi Belajar"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="8dp" />
 
         <LinearLayout
@@ -91,7 +91,7 @@
                         android:layout_height="wrap_content"
                         android:text="Jam"
                         android:textSize="10sp"
-                        android:textColor="@color/maroon"
+                        android:textColor="@color/sage"
                         android:layout_marginStart="12dp"
                         android:layout_marginTop="6dp" />
 
@@ -113,7 +113,7 @@
                     android:layout_height="wrap_content"
                     android:text=":"
                     android:textSize="20sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:padding="4dp"
                     android:gravity="center" />
 
@@ -131,7 +131,7 @@
                         android:layout_height="wrap_content"
                         android:text="Menit"
                         android:textSize="10sp"
-                        android:textColor="@color/maroon"
+                        android:textColor="@color/sage"
                         android:layout_marginStart="12dp"
                         android:layout_marginTop="6dp" />
 
@@ -153,7 +153,7 @@
                     android:layout_height="wrap_content"
                     android:text=":"
                     android:textSize="20sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:padding="4dp"
                     android:gravity="center" />
 
@@ -170,7 +170,7 @@
                         android:layout_height="wrap_content"
                         android:text="Detik"
                         android:textSize="10sp"
-                        android:textColor="@color/maroon"
+                        android:textColor="@color/sage"
                         android:layout_marginStart="12dp"
                         android:layout_marginTop="6dp" />
 
@@ -198,7 +198,7 @@
             android:text="☕ Durasi Istirahat"
             android:textSize="14sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="8dp" />
 
         <LinearLayout
@@ -229,7 +229,7 @@
                         android:layout_height="wrap_content"
                         android:text="Jam"
                         android:textSize="10sp"
-                        android:textColor="@color/maroon"
+                        android:textColor="@color/sage"
                         android:layout_marginStart="12dp"
                         android:layout_marginTop="6dp" />
 
@@ -251,7 +251,7 @@
                     android:layout_height="wrap_content"
                     android:text=":"
                     android:textSize="20sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:padding="4dp"
                     android:gravity="center" />
 
@@ -269,7 +269,7 @@
                         android:layout_height="wrap_content"
                         android:text="Menit"
                         android:textSize="10sp"
-                        android:textColor="@color/maroon"
+                        android:textColor="@color/sage"
                         android:layout_marginStart="12dp"
                         android:layout_marginTop="6dp" />
 
@@ -291,7 +291,7 @@
                     android:layout_height="wrap_content"
                     android:text=":"
                     android:textSize="20sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:padding="4dp"
                     android:gravity="center" />
 
@@ -308,7 +308,7 @@
                         android:layout_height="wrap_content"
                         android:text="Detik"
                         android:textSize="10sp"
-                        android:textColor="@color/maroon"
+                        android:textColor="@color/sage"
                         android:layout_marginStart="12dp"
                         android:layout_marginTop="6dp" />
 
@@ -336,7 +336,7 @@
             android:layout_width="match_parent"
             android:layout_height="8dp"
             android:layout_marginBottom="24dp"
-            android:progressTint="@color/maroon"
+            android:progressTint="@color/sage"
             android:progressBackgroundTint="#E0E0E0"
             android:progress="0" />
 
@@ -360,7 +360,7 @@
             android:layout_height="wrap_content"
             android:layout_marginBottom="12dp"
             android:text="⚡ Preset Cepat"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:textSize="16sp"
             android:textStyle="bold" />
 
@@ -404,7 +404,7 @@
                     android:text="0 menit"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/maroon" />
+                    android:textColor="@color/sage" />
 
             </LinearLayout>
 

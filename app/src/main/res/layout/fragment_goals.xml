@@ -17,7 +17,7 @@
             android:text="Target Belajar"
             android:textSize="24sp"
             android:textStyle="bold"
-            android:textColor="@color/maroon"
+            android:textColor="@color/sage"
             android:layout_marginBottom="20dp" />
 
         <!-- Daily Target Card -->
@@ -49,7 +49,7 @@
                         android:text="Target Hari Ini"
                         android:textSize="16sp"
                         android:textStyle="bold"
-                        android:textColor="@color/maroon" />
+                        android:textColor="@color/sage" />
 
                     <Button
                         android:id="@+id/btn_set_daily_target"
@@ -81,7 +81,7 @@
                     style="?android:attr/progressBarStyleHorizontal"
                     android:layout_width="match_parent"
                     android:layout_height="12dp"
-                    android:progressTint="@color/maroon"
+                    android:progressTint="@color/sage"
                     android:progressBackgroundTint="#E0E0E0"
                     android:progress="0" />
 
@@ -130,7 +130,7 @@
                     android:text="Target Minggu Ini"
                     android:textSize="16sp"
                     android:textStyle="bold"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginBottom="12dp" />
 
                 <TextView

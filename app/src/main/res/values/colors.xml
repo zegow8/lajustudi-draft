@@ -12,7 +12,7 @@
     <!-- Pomodoro Colors (Preserved - JANGAN DIHAPUS) -->
     <color name="primary">#FF5722</color>
     <color name="primary_dark">#E64A19</color>
-    <color name="accent">#4CAF50</color>
+    <color name="accent">#E9DBD4</color>
     <color name="background">#FFF3E0</color>
     <color name="surface">#FFFFFF</color>
     <color name="text_primary">#212121</color>
@@ -21,13 +21,13 @@
     <color name="break_color">#4CAF50</color>
 
     <!-- NEW MAROON THEME COLORS (TAMBAHAN) -->
-    <color name="maroon">#800000</color>
+    <color name="sage">#4C754E</color>
     <color name="maroon_light">#A52A2A</color>
-    <color name="maroon_dark">#5C0000</color>
-    <color name="maroon_soft_bg">#FFF5F0</color>
+    <color name="maroon_dark">#4C754E</color>
+    <color name="maroon_soft_bg">#7E9B84</color>
     <color name="card_background">#FFFFFF</color>
 
     <!-- Bottom Navigation Colors (TAMBAHAN) -->
-    <color name="bottom_nav_selected">#800000</color>
+    <color name="bottom_nav_selected">#4C754E</color>
     <color name="bottom_nav_unselected">#9E9E9E</color>
 </resources>

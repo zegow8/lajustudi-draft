@@ -18,17 +18,17 @@
             android:id="@+id/iv_logo"
             android:layout_width="32dp"
             android:layout_height="32dp"
-            android:src="@drawable/clomato"
+            android:src="@drawable/snakeclock"
             android:layout_marginEnd="10dp" />
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Clomato"
-            android:textSize="20sp"
-            android:textStyle="bold"
+            android:letterSpacing="0.02"
+            android:text="Lajustudi"
             android:textColor="@color/white"
-            android:letterSpacing="0.02" />
+            android:textSize="20sp"
+            android:textStyle="bold" />
 
     </LinearLayout>
 

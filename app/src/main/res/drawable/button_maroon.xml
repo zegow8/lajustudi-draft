@@ -17,7 +17,7 @@
     <!-- Button utama -->
     <item android:bottom="2dp" android:left="2dp" android:right="2dp" android:top="2dp">
         <shape>
-            <solid android:color="@color/maroon" />
+            <solid android:color="@color/sage" />
             <corners android:radius="14dp" />
         </shape>
     </item>

@@ -26,26 +26,26 @@
                 android:id="@+id/iv_logo"
                 android:layout_width="100dp"
                 android:layout_height="100dp"
-                android:src="@drawable/clomato"
+                android:src="@drawable/snakeclock"
                 android:layout_marginBottom="8dp"
                 android:contentDescription="Clomato Logo" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Clomato"
+                android:layout_marginBottom="4dp"
+                android:text="Lajustudi"
+                android:textColor="@color/sage"
                 android:textSize="28sp"
-                android:textStyle="bold"
-                android:textColor="@color/maroon"
-                android:layout_marginBottom="4dp" />
+                android:textStyle="bold" />
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
+                android:layout_marginBottom="32dp"
                 android:text="Buat Akun Baru"
-                android:textSize="14sp"
-                android:textColor="@color/maroon_light"
-                android:layout_marginBottom="32dp" />
+                android:textColor="@color/sage"
+                android:textSize="14sp" />
 
             <!-- Username Field - DALAM KOTAK (reuse edittext_box_maroon) -->
             <LinearLayout
@@ -60,7 +60,7 @@
                     android:layout_height="wrap_content"
                     android:text="Username"
                     android:textSize="12sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="16dp"
                     android:layout_marginTop="8dp" />
 
@@ -92,7 +92,7 @@
                     android:layout_height="wrap_content"
                     android:text="Password"
                     android:textSize="12sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="16dp"
                     android:layout_marginTop="8dp" />
 
@@ -124,7 +124,7 @@
                     android:layout_height="wrap_content"
                     android:text="Konfirmasi Password"
                     android:textSize="12sp"
-                    android:textColor="@color/maroon"
+                    android:textColor="@color/sage"
                     android:layout_marginStart="16dp"
                     android:layout_marginTop="8dp" />
 
@@ -162,7 +162,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Sudah punya akun? Login"
-                android:textColor="@color/maroon"
+                android:textColor="@color/sage"
                 android:textSize="14sp"
                 android:layout_marginTop="24dp"
                 android:padding="8dp"

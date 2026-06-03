@@ -15,7 +15,7 @@
     <!-- Toolbar maroon -->
     <item>
         <shape>
-            <solid android:color="@color/maroon" />
+            <solid android:color="@color/sage" />
         </shape>
     </item>
 </layer-list>
